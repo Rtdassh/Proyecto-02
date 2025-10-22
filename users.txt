@@ -1,0 +1,3 @@
+Marcos,12345,admin
+Sofia,123,user
+Julian,123,user
